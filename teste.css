@@ -1,0 +1,33 @@
+@keyframes animacao{
+from{
+    background: purple;
+    border-radius: 0px;
+    top: 0px;
+    left: 0px;
+}
+to{
+    background: red;
+    border-radius: 200px;
+    top: 100px;
+    left: 80px;
+    color: rgba(187, 0, 255, 0.616);
+}
+}
+
+#box{
+    width: 300px;
+    height: 300px;
+    background: rgb(36, 71, 118);
+}
+#box:hover{ 
+    width: 500px;
+    height: 500px;
+    background: rgba(166, 0, 255, 0.684);
+    transition: background 3s, width 5s;
+}
+#box h2{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    text-shadow: -5px 10px 5px black;
+}
